@@ -1,0 +1,71 @@
+{
+  "name": "x402-agent-toolkit",
+  "version": "1.0.0",
+  "description": "A comprehensive toolkit for building AI agents that can interact with x402 payment-protected APIs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "build": "tsc",
+    "dev": "node examples/basic-usage.js",
+    "docs": "typedoc --out docs src"
+  },
+  "keywords": [
+    "x402",
+    "api",
+    "agent",
+    "ai",
+    "blockchain",
+    "payments",
+    "crypto",
+    "stocks",
+    "weather",
+    "forex",
+    "data"
+  ],
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dontonon/x402-agent-toolkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dontonon/x402-agent-toolkit/issues"
+  },
+  "homepage": "https://github.com/dontonon/x402-agent-toolkit#readme",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=7.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "ethers": "^6.7.0",
+    "viem": "^2.0.0",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0",
+    "prettier": "^3.0.0",
+    "ts-jest": "^29.0.0",
+    "typedoc": "^0.25.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  }
+}
