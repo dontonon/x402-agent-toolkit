@@ -1,71 +1,47 @@
 {
   "name": "x402-agent-toolkit",
   "version": "1.0.0",
-  "description": "A comprehensive toolkit for building AI agents that can interact with x402 payment-protected APIs",
-  "main": "index.js",
+  "description": "Build and deploy x402 (HTTP 402) enabled APIs that accept USDC micropayments",
+  "main": "src/index.js",
+  "type": "module",
   "scripts": {
-    "test": "jest",
-    "lint": "eslint .",
-    "format": "prettier --write .",
-    "build": "tsc",
-    "dev": "node examples/basic-usage.js",
-    "docs": "typedoc --out docs src"
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/*.test.js"
   },
   "keywords": [
     "x402",
-    "api",
-    "agent",
-    "ai",
-    "blockchain",
-    "payments",
+    "http-402",
+    "micropayments",
+    "usdc",
     "crypto",
-    "stocks",
-    "weather",
-    "forex",
-    "data"
+    "blockchain",
+    "api",
+    "payment-gateway",
+    "agent",
+    "ai-agent"
   ],
-  "author": "OpenClaw Community",
+  "author": "",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dontonon/x402-agent-toolkit.git"
+    "url": "https://github.com/dontonon/x402-agent-toolkit"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "viem": "^2.21.0",
+    "@solana/web3.js": "^1.90.0",
+    "bs58": "^5.0.0",
+    "ioredis": "^5.3.2",
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   },
   "bugs": {
     "url": "https://github.com/dontonon/x402-agent-toolkit/issues"
   },
-  "homepage": "https://github.com/dontonon/x402-agent-toolkit#readme",
-  "engines": {
-    "node": ">=16.0.0",
-    "npm": ">=7.0.0"
-  },
-  "dependencies": {
-    "axios": "^1.6.0",
-    "ethers": "^6.7.0",
-    "viem": "^2.0.0",
-    "dotenv": "^16.3.0"
-  },
-  "devDependencies": {
-    "@types/node": "^20.0.0",
-    "@typescript-eslint/eslint-plugin": "^6.0.0",
-    "@typescript-eslint/parser": "^6.0.0",
-    "eslint": "^8.0.0",
-    "jest": "^29.0.0",
-    "prettier": "^3.0.0",
-    "ts-jest": "^29.0.0",
-    "typedoc": "^0.25.0",
-    "typescript": "^5.0.0"
-  },
-  "files": [
-    "dist/",
-    "src/",
-    "LICENSE",
-    "README.md"
-  ],
-  "types": "dist/index.d.ts",
-  "exports": {
-    ".": {
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
-    }
-  }
+  "homepage": "https://github.com/dontonon/x402-agent-toolkit#readme"
 }
